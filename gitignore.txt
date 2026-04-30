@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+.DS_Store
+
+# Backend
+backend/venv
+backend/__pycache__
+backend/instance
+*.sqlite3
+backend/uploads
+backend/.env
